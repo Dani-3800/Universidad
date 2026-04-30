@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" sizes="32x32" href="../icon/cropped-logonuevo-32x32.png">
     <link rel="icon" sizes="192x192" href="../icon/cropped-logonuevo-192x192.png">
+    <link href="../css/style.css" rel="stylesheet">
     <title>Daniel Morales</title>
-    <style>
+    <!-- <style>
         @import url("../css/_theme.css");
         body {
             background-color: var(--white);
@@ -61,50 +62,67 @@
         #ContenedorPerfil{
             padding-right: 30%;
         }
-    </style>
+    </style> -->
 </head>
-<body>
-    <div id="ContenedorPerfil">
-        <section id="Perfil">
-            <div id="ContenedorImagen">
-                <img src="30030004.jpg" alt="Foto de perfil">
-            </div>
-            <div>
-                <div id="ContenedorTexto">
-                    <h1>Daniel Morales</h1>
-                    <p id="Descripcion">Soy estudiante de Computacion de la UCV, ademas me desempeño como coordinador 
-                        en IT administrando el tenant de la empresa, supervisando los servidores y atencion especial
-                        de soporte tecnico. Músico en mis tiempos libres, amante del ejercicio y la naturaleza
-                    </p>
-                    <table>
-                        <tr>
-                            <td>Mi color favorito es: </td>
-                            <td class="Dato">Negro</td>
-                        </tr>
-                        <tr>
-                            <td>Mi libro favorito es: </td>
-                            <td class="Dato">La Iliada</td>
-                        </tr>
-                        <tr>
-                            <td>Mi género musical favorito es: </td>
-                            <td class="Dato">Rock/Pop</td>
-                        </tr>
-                        <tr>
-                            <td>Mi videojuego favorito es: </td>
-                            <td class="Dato">Uncharted (La saga)</td>
-                        </tr>
-                        <tr>
-                            <td><b>Lenguajes aprendidos: </b></td>
-                            <td class="Dato"><b>C/C++, Python, Java</b></td>
-                        </tr>
-                    </table>
-                    <p>
-                        Si necesitan comunicarse conmigo me pueden escribir a: <a href="mailto:danielmoralesvalentino@gmail.com">danielmoralesvalentino@gmail.com</a>
-                    </p>
+<body id="BodyPerfil">
+        <header>
+            <nav id="barra-navegacion">
+                <div id="logo">
+                    ATI<span id="siglas-ucv">[UCV]</span>Log
                 </div>
-            </div>
-    </section>
-    <div>
+                <form id="buscador-container">
+                    <input type="text" placeholder="Nombre...">
+                    <button type="submit">Buscar</button>
+                </form>
+                <div id="perfil-usuario">
+                    <img src="../icon/userIcon.svg" alt="Perfil">
+                </div>
+            </nav>
+        </header>
+        <div id="ContenedorPerfil">
+            <section id="Perfil">
+                <div id="ContenedorImagen">
+                    <img id="ImagenPerfil" src="30030004.jpg" alt="Foto de perfil">
+                </div>
+                <div>
+                    <div id="ContenedorTexto">
+                        <h1>Daniel Morales</h1>
+                        <p id="Descripcion">Soy estudiante de Computacion de la UCV, ademas me desempeño como coordinador 
+                            en IT administrando el tenant de la empresa, supervisando los servidores y atencion especial
+                            de soporte tecnico. Músico en mis tiempos libres, amante del ejercicio y la naturaleza
+                        </p>
+                        <table>
+                            <tr>
+                                <td>Mi color favorito es: </td>
+                                <td class="Dato">Negro</td>
+                            </tr>
+                            <tr>
+                                <td>Mi libro favorito es: </td>
+                                <td class="Dato">La Iliada</td>
+                            </tr>
+                            <tr>
+                                <td>Mi género musical favorito es: </td>
+                                <td class="Dato">Rock/Pop</td>
+                            </tr>
+                            <tr>
+                                <td>Mi videojuego favorito es: </td>
+                                <td class="Dato">Uncharted (La saga)</td>
+                            </tr>
+                            <tr>
+                                <td><b>Lenguajes aprendidos: </b></td>
+                                <td class="Dato"><b>C/C++, Python, Java</b></td>
+                            </tr>
+                        </table>
+                        <p>
+                            Si necesitan comunicarse conmigo me pueden escribir a: <a href="mailto:danielmoralesvalentino@gmail.com">danielmoralesvalentino@gmail.com</a>
+                        </p>
+                    </div>
+                </div>
+        </section>
+
+    <footer id="footerPerfil">
+        <hr>
+        <p>Copyright © 2026 Escuela de computación - ATI. Todos los derechos reservados</p>
+    </footer>
 </body>
-<footer></footer>
 </html>

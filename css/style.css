@@ -1,0 +1,195 @@
+ @import url("_theme.css");
+        body{
+            margin: 0;
+        }
+        #logo {
+            font-size: 50px;
+            font-weight: bold;
+            color: var(--white);
+        }
+        #barra-navegacion {
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;            
+            background-color: var(--main-color);  
+            padding: 10px 20px;
+
+        }
+        #siglas-ucv {
+            font-size: 24px; 
+            vertical-align: middle;
+        }
+
+        #buscador-container {
+            display: flex;
+            border-radius: 25px;
+            overflow: hidden;
+            background-color: var(--white);
+        }
+        #buscador-container input {
+            border: none;
+            padding: 10px 15px;
+            outline: none;
+        }
+
+        #perfil-usuario {
+            width: 55px;
+            height: 55px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        h1, span {
+            margin: 0;
+            font-family: var(--primary-font);
+            color: var(--white);
+        }
+        #ContenedorBarra {
+            display: flex;
+            border-radius: 25px;
+            background-color: var(--white);
+            overflow: hidden;
+            max-width: 300px;
+        }
+        #buscador {
+            border: none;
+            padding: 10px 20px;
+        }
+        button {
+            display: flex;
+            align-items: center;
+            border: none;
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding-left: 20px;
+            padding-right: 20px;
+            width: 100%;
+        }
+        #ContenedorPagina{
+            background-color: var(--grey-50);
+            padding-top: 5px;
+        }
+        h2 {
+            padding-left: 25px;
+            font-family: var(--primary-font);
+            color: var(--grey-800);
+            font-size: 40px;
+        }
+        #ContenedorPerfiles{
+            background-color: var(--grey-50);
+        }
+
+        .Perfil img{
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        #ContenedorPerfiles {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            padding: 40px;
+            gap: 25px;
+        }
+        .Perfil {
+            background-color: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            flex-direction: column;
+        }
+        .nombre {
+            padding: 15px;
+            text-align: left;
+        }
+        .nombre p {
+            margin: 0;
+            font-family: var(--flex-font);
+        }
+        .borde {
+            background-color: var(--main-color);
+            width: 100%;
+            height: 12px;
+        }
+        footer p{
+            color: var(--grey-400);
+            padding-left: 100px;
+        }
+        footer {
+            background-color: var(--grey-50);
+            padding: 15px;
+        }
+        hr {
+            color: var(--grey-800);
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        
+        body #BodyPerfil {
+            background-color: var(--grey-50);
+            margin-top: 0;
+            max-width: 1200px;
+            width: 95%;
+        }
+        #Perfil{
+            display: flex;
+            width: 400px;
+            
+        }
+        #ImagenPerfil {
+            width: 300px;
+            border-bottom-right-radius: 15%;
+        }
+        #ContenedorImagen{
+            background-color: var(--main-color);
+            display: flex;
+            padding-right: 8px;
+        }
+        #ContenedorTexto{
+            margin-left: 30px;
+            width: 70%; /* El texto ocupa el resto */
+            padding: 20px;
+            
+        }
+        h1 {
+            color: var(--main-color);
+            font-family: var(--condensed-font);
+        }
+        p {
+            font-family: var(--primary-font);
+        }
+        #Descripcion{
+            text-align:justify;
+            font-style: oblique;
+        }
+        table{
+            font-family: var(--primary-font);
+
+        }
+        #Perfil {
+            width: 100%;
+        }
+
+        .Dato {
+            padding-left: 5%;
+        }
+        #Perfil {
+            box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+            padding-right: 10%;
+        }
+        a:active{
+            color: var(--accent-color) !important;
+        }
+        
+        #ContenedorPerfil{
+            padding-right: 15%;
+            background-color: var(--grey-50);
+        }
+
+        #footerPerfil {
+            margin-top: 100px;
+            padding-bottom: 110px; 
+            clear: both;
+        }
+       
