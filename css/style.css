@@ -3,9 +3,10 @@
             margin: 0;
         }
         #logo {
-            font-size: 50px;
+            font-size: 5vw;
             font-weight: bold;
             color: var(--white);
+            font-family: var(--primary-font);
         }
         #barra-navegacion {
             display: flex;
@@ -16,7 +17,7 @@
 
         }
         #siglas-ucv {
-            font-size: 24px; 
+            font-size: 2vw; 
             vertical-align: middle;
         }
 
@@ -41,10 +42,14 @@
             justify-content: center;
             align-items: center;
         }
+        #Menu {
+            display: none;
+        }
         h1, span {
             margin: 0;
             font-family: var(--primary-font);
             color: var(--white);
+            font-size: 4vw;
         }
         #ContenedorBarra {
             display: flex;
@@ -66,6 +71,7 @@
             padding-left: 20px;
             padding-right: 20px;
             width: 100%;
+            font-size: 1vw;
         }
         #ContenedorPagina{
             background-color: var(--grey-50);
@@ -75,10 +81,16 @@
             padding-left: 25px;
             font-family: var(--primary-font);
             color: var(--grey-800);
-            font-size: 40px;
+            font-size: 5vw;
         }
         #ContenedorPerfiles{
             background-color: var(--grey-50);
+        }
+        #ImagenDaniel {
+            content: url("../30030004/30030004Big.jpg"); 
+            width: 100%;
+            height: 200px;
+            display: block;
         }
 
         .Perfil img{
@@ -91,6 +103,13 @@
             grid-template-columns: repeat(3, 1fr);
             padding: 40px;
             gap: 25px;
+        }
+
+        #ContenedorPerfiles img{
+            width: 100% !important;
+            height: 250px !important; 
+            object-fit: cover;        
+            object-position: center;
         }
         .Perfil {
             background-color: var(--white);
@@ -105,7 +124,10 @@
 
         .Perfil:hover{
             transform: scale(1.05) rotate(3deg); 
-            border-bottom: 5px solid var(--accent-color);
+        }
+
+        .Perfil:hover .borde{
+           background-color: var(--accent-color);
         }
         
         .nombre {
@@ -124,6 +146,7 @@
         footer p{
             color: var(--grey-400);
             padding-left: 100px;
+            font-size: 1vw;
         }
         footer {
             background-color: var(--grey-50);
@@ -135,20 +158,27 @@
             margin-bottom: 0;
         }
 
-        
+
+
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
         body #BodyPerfil {
             background-color: var(--grey-50);
+            display: flex;
+            flex-direction: column;
             margin-top: 0;
             max-width: 1200px;
             width: 95%;
         }
         #Perfil{
             display: flex;
-            width: 400px;
-            
+            max-width: 100%;
         }
         #ImagenPerfil {
-            width: 300px;
+            content: url("../30030004/30030004Big.jpg");
+            width: 400px;
             border-bottom-right-radius: 15%;
         }
         #ContenedorImagen{
@@ -158,16 +188,19 @@
         }
         #ContenedorTexto{
             margin-left: 30px;
-            width: 70%; /* El texto ocupa el resto */
+            width: 80%; 
             padding: 20px;
+            font-size: 1.5vw;
             
         }
         h1 {
             color: var(--main-color);
             font-family: var(--condensed-font);
+            font-size: 4vw;
         }
         p {
             font-family: var(--primary-font);
+            font-size: 1.5vw;
         }
         #Descripcion{
             text-align:justify;
@@ -177,33 +210,236 @@
             font-family: var(--primary-font);
 
         }
-        #Perfil {
-            width: 100%;
-        }
 
         .Dato {
             padding-left: 5%;
         }
         #Perfil {
             box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
-            padding-right: 10%;
         }
         a:active{
             color: var(--accent-color) !important;
         }
         
         #ContenedorPerfil{
-            padding-right: 15%;
+            display: flex;
             background-color: var(--grey-50);
+            flex: 1
         }
 
-        #footerPerfil {
-            margin-top: 100px;
-            padding-bottom: 110px; 
-            clear: both;
+        #footerPerfil hr{
+            color: var(--grey-800);
+            width: 100%;       
+            border: 0;           
+            margin-left: 0;     
+            margin-right: 0;
+            padding: 0;
+        }
+        #footerPerfil p {
+            text-align: center;
         }
         
         .Redireccion {
             text-decoration: none;
         }
        
+
+        @media screen and (min-width: 320px) and (max-width: 480px){
+            #buscador-container, #perfil-usuario{
+                display: none;
+            }
+
+            #Menu {
+                width: 30px;
+                height: auto;
+                display: flex;
+                flex: 1;
+                justify-content: flex-end;
+                align-items: center;
+            }
+            #Logo{
+                display: flex;
+                flex-shrink: 0;
+                align-items: center;
+                max-width: 100%;
+                width: 16px;
+            }
+
+            #ContenedorPerfiles {
+                grid-template-columns: 1fr !important;
+                gap: 20px;
+            }
+
+            #ImagenDaniel {
+                content: url("../30030004/30030004Small.jpg") !important;
+                width: 150vw;
+            }
+
+            #ImagenPerfil {
+                content: url("../30030004/30030004Small.jpg") !important;
+                border-bottom-right-radius: 15%;
+            }
+
+            #barra-navegacion{
+                max-width: 100%;
+                display: flex;
+                padding: 10px 15px;
+            }
+                #ContenedorPerfil {
+                    display: block; 
+                    width: 100% !important;
+                }
+
+                #Perfil {
+                    display: flex !important;
+                    flex-direction: column !important; 
+                    max-width: 100% !important;
+                    align-items: center; 
+                    
+                }
+
+                #ContenedorImagen, #ContenedorTexto {
+                    width: 100% !important;
+                    max-width: 100%;
+                    text-align: center; 
+                }
+
+                #ContenedorImagen img {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                }
+                #ContenedorTexto {
+                    width: 100% !important; 
+                    padding: 20px;          
+                    box-sizing: border-box; 
+                    text-align: left;
+                }
+                #ContenedorTexto h2, #ContenedorTexto p, #ContenedorTexto td {
+                    text-align: left; 
+                    font-size: 3vw !important;  
+                }
+                #ContenedorTexto h1 {
+                    font-size: 3vw !important;  
+                    
+                }
+        }
+
+        @media screen and (min-width: 481px) and (max-width: 1024px){
+            #buscador-container, #perfil-usuario{
+                display: none;
+            }
+
+            #Menu {
+                width: 30px;
+                height: auto;
+                display: flex;
+                flex: 1;
+                justify-content: flex-end;
+                align-items: center;
+            }
+            #Logo{
+                display: flex;
+                flex-shrink: 0;
+                align-items: center;
+                max-width: 100%;
+                width: 16px;
+            }
+
+            #ContenedorPerfiles {
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 20px;
+            }
+
+            #ImagenDaniel {
+                content: url("../30030004/30030004Small.jpg") !important;
+                width: 150vw;
+            }
+            #ImagenPerfil {
+                content: url("../30030004/30030004Small.jpg") !important;
+                border-bottom-right-radius: 15%;
+            }
+
+            #barra-navegacion{
+                max-width: 100%;
+            }
+                #ContenedorPerfil {
+                    display: block; /* O flex-direction: column */
+                    width: 100% !important;
+                }
+
+                #Perfil {
+                    display: flex !important;
+                    flex-direction: column !important; 
+                    max-width: 100% !important;
+                    align-items: center; 
+                   
+                }
+
+                #ContenedorImagen, #ContenedorTexto {
+                    width: 100% !important;
+                    max-width: 100%;
+                    text-align: center; 
+                }
+
+                #ContenedorImagen img {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                }
+                #ContenedorTexto {
+                    width: 100% !important; 
+                    padding: 20px;          
+                    box-sizing: border-box; 
+                }
+                #ContenedorTexto h2, #ContenedorTexto p, #ContenedorTexto ul {
+                    text-align: left; 
+                    font-size: 14px;  
+                }
+        }
+
+
+
+        @media screen and (min-width: 1025px) and (max-width: 1200px){
+            #ContenedorPerfiles {
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 20px;
+            }
+
+            #barra-navegacion{
+                max-width: 100%;
+            }
+                #ContenedorPerfil {
+                    display: block; /* O flex-direction: column */
+                    width: 100% !important;
+                }
+
+                #Perfil {
+                    display: flex !important;
+                    flex-direction: column !important; 
+                    max-width: 100% !important;
+                    align-items: center; 
+                   
+                }
+
+                #ContenedorImagen, #ContenedorTexto {
+                    width: 100% !important;
+                    max-width: 100%;
+                    text-align: center; 
+                }
+
+                #ContenedorImagen img {
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                }
+                #ContenedorTexto {
+                    width: 100% !important; 
+                    padding: 20px;          
+                    box-sizing: border-box; 
+                }
+                #ContenedorTexto h2, #ContenedorTexto p, #ContenedorTexto ul {
+                    text-align: left; 
+                    font-size: 14px;  
+                }
+        }
