@@ -1,0 +1,16 @@
+const profile = {
+    "name": "Daniel Morales",
+    "descripcion": "Soy estudiante de Computacion de la UCV, ademas me desempeño como coordinador 
+                    en IT administrando el tenant de la empresa, supervisando los servidores y atencion especial
+                    de soporte tecnico. Músico en mis tiempos libres, amante del ejercicio y la naturaleza",
+    "color": "Negro",
+    "book": ["Iliada"],
+    "music": ["Rock/Pop"],
+    "video_game": ["Uncharted"],
+    "lenguage": ["C/C++", "Python", "Java", "JavSrcript"],
+    "email": "danilemoralesvalentino@gmail.com",
+    "ci": "30030004",
+    "gender": "masculino",
+    "birth_date": "23/12/2002",
+    "image_ext": ".jpg"
+}
