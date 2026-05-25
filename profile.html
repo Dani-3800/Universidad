@@ -7,21 +7,19 @@
     <link rel="icon" sizes="192x192" href="../icon/cropped-logonuevo-192x192.png">
     <link href="css/style.css" rel="stylesheet">
     <script type="text/javascript" src="data/index.json" defer></script>
-    <script src="js/index.js" defer></script>
+    <script src="js/profile.js" defer></script>
     <title></title>
     <title></title>
 </head>
 <body id="BodyPerfil">
         <header>
             <nav id="barra-navegacion">
-                <a class="Redireccion" href="index.html">
-                    <div id="logo">
-                        <span id="siglas-ucv"></span>
-                    </div>
-                </a>
+                <div id="logo">
+                    <span id="siglas-ucv"></span>
+                </div>
                 <form id="buscador-container">
-                    <input type="text" placeholder="Nombre...">
-                    <button type="submit"></button>
+                    <input type="text" id="text">
+                    <button type="submit" id="busqueda"></button>
                 </form>
                 <div id="perfil-usuario">
                     <img src="icon/userIcon.svg" alt="Perfil">
@@ -31,36 +29,36 @@
         <div id="ContenedorPerfil">
             <section id="Perfil">
                 <div id="ContenedorImagen">
-                    <img id="ImagenPerfil" src="30030004.jpg" alt="Foto de perfil">
+                    <img id="ImagenPerfil"  alt="Foto de perfil">
                 </div>
                 <div>
                     <div id="ContenedorTexto">
-                        <h1></h1>
+                        <h1 id="nombre"></h1>
                         <p id="Descripcion"></p>
                         <table>
                             <tr>
-                                <td></td>
+                                <td class = "inf"></td>
                                 <td class="Dato"></td>
                             </tr>
                             <tr>
-                                <td></td>
+                                <td class = "inf"></td>
                                 <td class="Dato"></td>
                             </tr>
                             <tr>
-                                <td></td>
+                                <td class = "inf"></td>
                                 <td class="Dato"></td>
                             </tr>
                             <tr>
-                                <td></td>
+                                <td class = "inf"></td>
                                 <td class="Dato"></td>
                             </tr>
                             <tr>
-                                <td><b></b></td>
+                                <td class = "inf"><b></b></td>
                                 <td class="Dato"><b></b></td>
                             </tr>
                         </table>
-                        <p>
-                            <a href=""></a>
+                        <p id="txtcorreo">
+                            
                         </p>
                     </div>
                 </div>

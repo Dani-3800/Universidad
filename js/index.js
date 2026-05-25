@@ -28,7 +28,7 @@ conf.onload = () => {
     }
     document.getElementById('busqueda').innerHTML = `${config.search}`;
 
-    document.getElementsByTagName('footer')[0].innerHTML = `${config.copyRight}`;
+    document.getElementsByTagName('footer')[0].innerHTML = `<p>${config.copyRight}</p>`;
     document.getElementById('semestre').innerHTML = `${config.semester}`;
 
     var cantPerfiles = profiles.length;
@@ -45,8 +45,6 @@ conf.onload = () => {
         for (let i = 0; i < cantPerfiles; i++) {
             if (search == '' || regex.test(profiles[i].name)) {
                 
-                // 🚀 INYECTAMOS LA ESTRUCTURA COMPLETA DE LA REDIRECCIÓN Y LA TARJETA
-                // Corregido: Ahora sí mapea el nombre dentro del <p>
                 contenedor.innerHTML += `
                         <div class="Perfil">
                             <img src="${profiles[i].ci}/${profiles[i].ci}Big${profiles[i].image_ext}" alt="${profiles[i].name}">
