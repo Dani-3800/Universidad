@@ -43,7 +43,6 @@ conf.onload = () => {
     const descripcion = document.getElementsByClassName(`inf`);
     const dato = document.getElementsByClassName(`Dato`);
 
-    // 🚀 CARGA DINÁMICA DEL PERFIL
     const cedula = urlParams.get(`ci`); // Tu variable real
     
     if (cedula) {
