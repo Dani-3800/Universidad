@@ -1,10 +1,9 @@
-const profiles = 
-[
+const profiles = [
     {
         "ci": "30030004",
         "image_ext": ".jpg",
         "name": "Daniel Morales"
-    }
+    },
     {
         "ci": "29765263",
         "image_ext": ".jpg",
