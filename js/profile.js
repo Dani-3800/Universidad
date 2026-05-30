@@ -19,6 +19,9 @@ conf.onload = () => {
     if (siglasContainer) {
         siglasContainer.innerHTML = `${config.site[0]}<span id="siglas-ucv">${config.site[1]}</span>${config.site[2]}`;
     }
+    siglasContainer.addEventListener("click",function(){
+        window.location.href = `index.html`;
+    });
     
     // 3. Input de búsqueda
     const inputBusqueda = document.getElementById(`text`);
@@ -28,13 +31,18 @@ conf.onload = () => {
             inputBusqueda.value = search;
         }
     }
-    
+    const inputBusquedaMini = document.getElementById(`textMini`);
+    if (inputBusquedaMini) {
+        inputBusquedaMini.placeholder = `${config.home}...`;
+        if(search != ''){inputBusqueda.value = search;}
+    }    
     // 4. Botón de búsqueda (busqueda con minúscula)
     const botonBusqueda = document.getElementById('busqueda');
     if (botonBusqueda) {
         botonBusqueda.innerHTML = `${config.search}`;
     }
-
+    const botonBusquedaMini = document.getElementById(`busquedaMini`);
+    if (botonBusquedaMini) {botonBusquedaMini.innerHTML = `${config.search}`;}
     // 5. Footer
     if (document.getElementById('footerPerfil')) {
         document.getElementById('footerPerfil').innerHTML = `<hr><p>${config.copyRight}</p>`;

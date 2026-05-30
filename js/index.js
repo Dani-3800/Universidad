@@ -28,10 +28,24 @@ conf.onload = () => {
             inputBusqueda.value = search;
         }
     }
+
+    const inputBusquedaMini = document.getElementById(`textMini`);
+    if (inputBusquedaMini) {
+        inputBusquedaMini.placeholder = `${config.home}...`;
+        if(search != ''){inputBusqueda.value = search;}
+    }
     
     const botonBusqueda = document.getElementById('busqueda');
     if (botonBusqueda) {
-        botonBusqueda.innerHTML = `${config.search}`;
+        botonBusqueda.innerHTML = `<p>${config.search}</p>`;
+    }
+
+    const botonBusquedaMini = document.getElementById(`busquedaMini`);
+    if (botonBusquedaMini) {botonBusquedaMini.innerHTML = `${config.search}`;}
+
+    const txtMiPerfil = document.getElementById(`MiPerfil`);
+    if(txtMiPerfil) {
+        txtMiPerfil.innerHTML = `${config.profile}`;
     }
 
     // 4. Footer
@@ -44,18 +58,17 @@ conf.onload = () => {
         txtSemestre.innerHTML = `${config.semester}`;
     }
 
-    // 🚀 NUEVO: Capturar el envío del formulario para actualizar la URL
-    // Nota: Asegúrate de que tu etiqueta <form> en el HTML tenga id="formulario-busqueda" o adáptalo a su ID real
-    const formulario = document.getElementById('formulario-busqueda') || document.querySelector('form');
+   
+    const formulario = document.getElementById('buscador-container') || document.querySelector('form');
     if (formulario && inputBusqueda) {
         formulario.addEventListener('submit', function (event) {
-            event.preventDefault(); // Evita que la página haga un refresh plano
-            // Recarga mandando el idioma y la palabra que escribió el usuario en el cuadro de texto
+            event.preventDefault();
             window.location.href = `index.html?lang=${lenguaje}&search=${inputBusqueda.value.trim()}`;
         });
     }
 
-    // 🚀 RENDERIZADO Y FILTRO DE PERFILES
+
+
     var cantPerfiles = profiles.length;
     var perfilesCargados = [];
     var contador = 0;
@@ -64,7 +77,7 @@ conf.onload = () => {
     const contenedor = document.getElementById("ContenedorPerfiles"); 
     
     if (contenedor) {
-        contenedor.innerHTML = ''; // Limpiamos las tarjetas estáticas de prueba
+        contenedor.innerHTML = '';
 
         for (let i = 0; i < cantPerfiles; i++) {
             if (search == '' || regex.test(profiles[i].name)) {
@@ -85,13 +98,12 @@ conf.onload = () => {
         }
     }
 
-    // 5. Mensaje de no encontrado (Ahora sí se activará al recargar con 0 coincidencias)
     const txtNoEncontrado = document.getElementById("noEncontrado");
     if (contador == 0 && txtNoEncontrado) {
         txtNoEncontrado.innerHTML = `${config.no_found.replace("[query]", `&nbsp<b>${search}</b>`)}`;
     }
     
-    // 6. Asignación de clics
+  
     const perfiles = document.getElementsByClassName('Perfil');
     for (let i = 0; i < contador; i++) {
         if (perfiles[i]) {
@@ -100,4 +112,16 @@ conf.onload = () => {
             });
         }
     }
+
+    siglasContainer.addEventListener("click",function(){
+        window.location.href = `index.html`;
+    });
 };
+
+document.getElementById("Menu").addEventListener("click", function () {
+    if (document.getElementById("menuDesplegable").style.display == 'none') {
+        document.getElementById("menuDesplegable").style.display = 'flex';
+    } else {
+        document.getElementById("menuDesplegable").style.display = 'none';
+    }
+});

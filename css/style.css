@@ -6,10 +6,13 @@
             margin: 0;
         }
         #logo {
-            font-size: 5vw;
             font-weight: bold;
             color: var(--white);
             font-family: var(--primary-font);
+        }
+        #siglas-ucv{
+            font-size: 3vw;
+            vertical-align: middle;
         }
         #barra-navegacion {
             display: flex;
@@ -19,10 +22,7 @@
             padding: 10px 20px;
 
         }
-        #siglas-ucv {
-            font-size: 2vw; 
-            vertical-align: middle;
-        }
+
 
         #buscador-container {
             display: flex;
@@ -46,6 +46,9 @@
             align-items: center;
         }
         #Menu {
+            display: none;
+        }
+        #menuDesplegable {
             display: none;
         }
         h1, span {
@@ -74,7 +77,7 @@
             padding-left: 20px;
             padding-right: 20px;
             width: 100%;
-            font-size: 1vw;
+            font-size: 0.4vw;
         }
         #ContenedorPagina{
             background-color: var(--grey-50);
@@ -154,6 +157,7 @@
         footer {
             background-color: var(--grey-50);
             padding: 15px;
+            text-align: center;
         }
         hr {
             color: var(--grey-800);
@@ -260,14 +264,24 @@
                 justify-content: flex-end;
                 align-items: center;
             }
-            #Logo{
+            #logo{
                 display: flex;
                 flex-shrink: 0;
                 align-items: center;
                 max-width: 100%;
                 width: 16px;
             }
-
+            #siglas-ucv {
+                font-size: 7vw;
+            }
+            .separadorMenuDesplegable{
+                margin: 5% 0% 5% 0%;
+                width: 100%;
+                background-color: white;
+            }
+            .nombre p{
+                font-size: 4vw;
+            }
             #ContenedorPerfiles {
                 grid-template-columns: 1fr !important;
                 gap: 20px;
@@ -326,7 +340,87 @@
                     font-size: 3vw !important;  
                     
                 }
-               
+
+                #menuDesplegable{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: flex-end;
+                    flex-direction: column;
+                    background-color: var(--main-color);
+                    font-size: 2vw;
+                    color: white;
+                    padding: 0% 5% 5% 5%;
+           
+                }
+                #buscador-containerMini{
+                    display: flex;
+                    margin: 0;
+                    width: 100%;
+                    height: 2.85%;
+                    justify-content: center;
+                }
+                #textMini {
+                    display: flex;
+                    align-items: center;
+                    border: none;
+                    width: 75%;
+                    border-radius: 25px 0px 0px 25px;
+                    font-size: 3vw;
+                    padding: 10px;
+                }
+                #busquedaMini {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border: none;
+                    width: 25%;
+                    border-radius: 0px 25px 25px 0px;
+                    color: white;
+                    font-size: 3vw;
+                    background-color: var(--accent-color);
+                }
+                #perfil-usuarioMini {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 55px;
+                    height: 55px;
+                    background-color: var(--accent-color);
+                    border-radius: 100%;
+                    margin: 0;
+                }
+                #ContendorMiPerfil{
+                    display: flex;
+                    flex-direction: row;
+                    gap: 15px;
+                }
+                #MiPerfil{
+                    display: flex;
+                    align-items: center;
+                    font-size: 3.5vw;
+                }
+                #perfil-usuarioMini{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 55px;
+                    height: 55px;
+                    background-color: var(--accent-color);
+                    border-radius: 100%;
+                    margin: 0;
+                }
+                #iconoUsuarioMini {
+                    display: flex;
+                    width: 70%;
+                    height: 70%;
+                }
+            footer p{
+                font-size: 3vw;
+                text-align: center;
+                padding-left: 45px;
+                padding-right: 10px;
+            }
+
         }
 
         @media screen and (min-width: 481px) and (max-width: 1024px){
@@ -350,6 +444,18 @@
                 width: 16px;
             }
 
+            #siglas-ucv {
+                font-size: 7vw;
+            }
+            .separadorMenuDesplegable{
+                margin: 5% 0% 5% 0%;
+                width: 100%;
+                background-color: white;
+            }
+            .nombre p{
+                font-size: 4vw;
+            }
+
             #ContenedorPerfiles {
                 grid-template-columns: repeat(2, 1fr) !important;
                 gap: 20px;
@@ -362,6 +468,10 @@
             #ImagenPerfil {
                 content: url("../30030004/30030004Small.jpg") !important;
                 border-bottom-right-radius: 15%;
+            }
+            #MiPerfilContenedor{
+                display: flex;
+                justify-content: space-between;
             }
 
             #barra-navegacion{
@@ -399,6 +509,74 @@
                 #ContenedorTexto h2, #ContenedorTexto p, #ContenedorTexto ul {
                     text-align: left; 
                     font-size: 14px;  
+                }
+                #menuDesplegable{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: flex-end;
+                    flex-direction: column;
+                    background-color: var(--main-color);
+                    font-size: 2vw;
+                    color: white;
+                    padding: 0% 5% 5% 5%;
+           
+                }
+                #ContendorMiPerfil{
+                    display: flex;
+                    flex-direction: row;
+                    gap: 15px;
+                }
+                #MiPerfil{
+                    display: flex;
+                    align-items: center;
+                    font-size: 3.5vw;
+                }
+                #buscador-containerMini{
+                    display: flex;
+                    margin: 0;
+                    width: 100%;
+                    height: 2.85%;
+                    justify-content: center;
+                }
+                #textMini {
+                    display: flex;
+                    align-items: center;
+                    border: none;
+                    width: 75%;
+                    border-radius: 25px 0px 0px 25px;
+                    font-size: 3vw;
+                    padding: 10px;
+                }
+                #busquedaMini {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border: none;
+                    width: 25%;
+                    border-radius: 0px 25px 25px 0px;
+                    color: white;
+                    font-size: 3vw;
+                    background-color: var(--accent-color);
+                }
+                #perfil-usuarioMini{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 55px;
+                    height: 55px;
+                    background-color: var(--accent-color);
+                    border-radius: 100%;
+                    margin: 0;
+                }
+                #iconoUsuarioMini {
+                    display: flex;
+                    width: 70%;
+                    height: 70%;
+                }
+                footer p{
+                    font-size: 3vw;
+                    text-align: center;
+                    padding-left: 50px;
                 }
         }
 
@@ -449,14 +627,14 @@
                
         }
         #noEncontrado {
-            text-align: center;         /* ¡Lo centra horizontalmente! */
-            font-family: var(--primary-font); /* Usa la fuente del proyecto */
-            font-size: 2vw;             /* Un tamaño óptimo para PC */
-            color: var(--main-color);   /* El azul de tu paleta (o --accent-color si lo quieres resaltar) */
-            margin-top: 50px;           /* Le da separación respecto al título de arriba */
+            text-align: center;         
+            font-family: var(--primary-font); 
+            font-size: 2vw;             
+            color: var(--main-color);   
+            margin-top: 50px;           
             width: 100%;
-            margin: 0;                    /* Quitamos por completo los márgenes externos */
-            padding-top: 40px;            /* Separación controlada con respecto al título de arriba */
-            padding-bottom: 40px;         /* Separación controlada con respecto al footer */
-            box-sizing: border-box;               /* Obliga a que ocupe todo el espacio disponible */
+            margin: 0;                    
+            padding-top: 40px;            
+            padding-bottom: 40px;        
+            box-sizing: border-box;              
         }
