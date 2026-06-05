@@ -1,3 +1,5 @@
+console.log("Log afuera: ",this);
+
 const urlParams = new URLSearchParams(window.location.search);
 const lenguaje = urlParams.get('lang') || `ES`;
 
@@ -7,6 +9,8 @@ conf.src = `conf/config${lenguaje}.json`; // Corregido: lenguaje
 document.head.appendChild(conf);
 
 conf.onload = () => {
+    console.log("log en onload:", this);
+
     const search = urlParams.get(`search`) || '';
     
     // 1. Título de la pestaña
@@ -20,6 +24,7 @@ conf.onload = () => {
         siglasContainer.innerHTML = `${config.site[0]}<span id="siglas-ucv">${config.site[1]}</span>${config.site[2]}`;
     }
     siglasContainer.addEventListener("click",function(){
+        console.log("log click logo:", this);
         window.location.href = `index.html`;
     });
     
@@ -39,6 +44,7 @@ conf.onload = () => {
     // 4. Botón de búsqueda (busqueda con minúscula)
     const botonBusqueda = document.getElementById('busqueda');
     if (botonBusqueda) {
+        console.log("log click boton:", this);
         botonBusqueda.innerHTML = `${config.search}`;
     }
     const botonBusquedaMini = document.getElementById(`busquedaMini`);
