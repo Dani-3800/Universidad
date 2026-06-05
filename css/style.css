@@ -93,7 +93,6 @@
             background-color: var(--grey-50);
         }
         #ImagenDaniel {
-            content: url("../30030004/30030004Big.jpg"); 
             width: 100%;
             height: 200px;
             display: block;
@@ -184,7 +183,6 @@
             max-width: 100%;
         }
         #ImagenPerfil {
-            content: url("../30030004/30030004Big.jpg");
             width: 400px;
             border-bottom-right-radius: 15%;
         }
@@ -288,12 +286,10 @@
             }
 
             #ImagenDaniel {
-                content: url("../30030004/30030004Small.jpg") !important;
                 width: 150vw;
             }
 
             #ImagenPerfil {
-                content: url("../30030004/30030004Small.jpg") !important;
                 border-bottom-right-radius: 15%;
             }
 
@@ -462,11 +458,9 @@
             }
 
             #ImagenDaniel {
-                content: url("../30030004/30030004Small.jpg") !important;
                 width: 150vw;
             }
             #ImagenPerfil {
-                content: url("../30030004/30030004Small.jpg") !important;
                 border-bottom-right-radius: 15%;
             }
             #MiPerfilContenedor{
